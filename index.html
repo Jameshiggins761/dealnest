@@ -1,59 +1,189 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Vyrovant helps you compare tech, gaming gear, and everyday electronics before you buy.">
 <meta name="theme-color" content="#0b1020">
 <title>Vyrovant | Find gear worth your money</title>
 <style>
 :root{--bg:#0b1020;--panel:#121a2e;--panel2:#18243d;--text:#f4f7ff;--muted:#aab6ce;--line:#293650;--mint:#49dfc0;--violet:#9585ff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#30285f 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:#0b1020eF;border-bottom:1px solid #ffffff14;backdrop-filter:blur(15px)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.35rem;font-weight:900;letter-spacing:-.8px}.brand span{color:var(--mint)}nav{display:flex;gap:24px;color:var(--muted);font-size:.92rem}nav a:hover{color:#fff}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--violet);color:white;border:0;border-radius:12px;padding:11px 16px;font-weight:800;cursor:pointer}.nav-cta{font-size:.88rem}
-.hero{padding:68px 0 44px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:1.7px;color:var(--mint);font-weight:850}.hero h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.01;letter-spacing:-3px;margin:13px 0 18px}.hero h1 em{font-style:normal;color:var(--mint)}.lead{font-size:1.1rem;color:var(--muted);max-width:610px}.search{display:flex;gap:10px;margin-top:25px;max-width:620px}.search input{flex:1;min-width:0;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:#111a2d;color:white;font:inherit}.hero-art{border:1px solid #ffffff20;border-radius:25px;background:linear-gradient(145deg,#25234d,#153044);padding:26px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 25px 80px #0005}.hero-art .art-icon{font-size:4.2rem;letter-spacing:10px}.hero-art h2{font-size:1.55rem;line-height:1.2;margin:8px 0}.hero-art p{color:#c0c9dd;margin:0}
-section{padding:35px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:19px}h2{font-size:1.75rem;letter-spacing:-.8px;margin:0}.muted{color:var(--muted)}.categories{display:grid;grid-template-columns:repeat(7,1fr);gap:11px}.cat{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px 8px;text-align:center;cursor:pointer;transition:.18s}.cat:hover,.cat.active{border-color:var(--violet);background:var(--panel2);transform:translateY(-2px)}.cat span{display:block;font-size:1.75rem;margin-bottom:5px}.cat b{font-size:.8rem}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0}.filters button{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 13px;border-radius:999px;cursor:pointer}.filters button.active{background:#302957;border-color:var(--violet);color:#fff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.product{background:linear-gradient(150deg,#151f35,#11192b);border:1px solid var(--line);border-radius:18px;padding:17px;display:flex;flex-direction:column;min-height:245px}.product-art{height:76px;border-radius:12px;background:linear-gradient(135deg,#222e4b,#2a2450);display:grid;place-items:center;font-size:2.5rem;margin-bottom:14px}.tag{font-size:.7rem;color:var(--mint);font-weight:850;text-transform:uppercase;letter-spacing:1px}.product h3{font-size:1.08rem;margin:5px 0}.product p{font-size:.9rem;color:var(--muted);margin:4px 0 15px}.product-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px}.price{font-weight:800;font-size:.87rem}.small{padding:9px 12px;font-size:.82rem;border-radius:10px}.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.guide{padding:20px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#17243d,#15152e)}.guide .ico{font-size:1.7rem}.guide h3{margin:8px 0 5px}.guide p{margin:0;color:var(--muted);font-size:.9rem}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.step{padding:18px;border-radius:15px;background:var(--panel);border:1px solid var(--line)}.step b{color:var(--mint);font-size:.8rem}.step h3{margin:5px 0}.step p{margin:0;color:var(--muted);font-size:.9rem}.disclosure{margin:30px 0 10px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#111a2d;color:var(--muted);font-size:.84rem}.disclosure strong{color:white}footer{border-top:1px solid var(--line);margin-top:25px;padding:28px 0 40px;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.empty{grid-column:1/-1;padding:35px;text-align:center;border:1px dashed var(--line);border-radius:15px;color:var(--muted)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#30285f 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1020eF;border-bottom:1px solid #ffffff14;backdrop-filter:blur(15px)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.35rem;font-weight:900;letter-spacing:-.8px}.brand span{color:var(--mint)}nav{display:flex;gap:24px;color:var(--muted);font-size:.92rem}nav a:hover{color:#fff}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--violet);color:white;border:0;border-radius:12px;padding:11px 16px;font:inherit;font-weight:800;cursor:pointer}.nav-cta{font-size:.88rem}.btn:hover,.nav-cta:hover{filter:brightness(1.07)}
+.hero{padding:68px 0 44px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow{font-size:.76rem;text-transform:uppercase;letter-spacing:1.7px;color:var(--mint);font-weight:850}.hero h1{font-size:clamp(2.7rem,6vw,4.8rem);line-height:1.01;letter-spacing:-3px;margin:13px 0 18px}.hero h1 em{font-style:normal;color:var(--mint)}.lead{font-size:1.1rem;color:var(--muted);max-width:610px}.search{display:flex;gap:10px;margin-top:25px;max-width:620px}.search input{flex:1;min-width:0;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:#111a2d;color:#fff;font:inherit}.hero-art{border:1px solid #ffffff20;border-radius:25px;background:linear-gradient(145deg,#25234d,#153044);padding:26px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 25px 80px #0005}.hero-art .art-icon{font-size:4.2rem;letter-spacing:10px}.hero-art h2{font-size:1.55rem;line-height:1.2;margin:8px 0}.hero-art p{color:#c0c9dd;margin:0}
+section{padding:35px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:19px}h2{font-size:1.75rem;letter-spacing:-.8px;margin:0}.muted{color:var(--muted)}.categories{display:grid;grid-template-columns:repeat(7,1fr);gap:11px}.cat{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px 8px;text-align:center;cursor:pointer;transition:.18s;color:var(--text);font:inherit}.cat:hover,.cat.active{border-color:var(--violet);background:var(--panel2);transform:translateY(-2px)}.cat span{display:block;font-size:1.75rem;margin-bottom:5px}.cat b{font-size:.8rem}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0}.filters button{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 13px;border-radius:999px;cursor:pointer;font:inherit}.filters button.active{background:#302957;border-color:var(--violet);color:#fff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.product{background:linear-gradient(150deg,#151f35,#11192b);border:1px solid var(--line);border-radius:18px;padding:17px;display:flex;flex-direction:column;min-height:245px}.product-art{height:76px;border-radius:12px;background:linear-gradient(135deg,#222e4b,#2a2450);display:grid;place-items:center;font-size:2.5rem;margin-bottom:14px;overflow:hidden}.product-art img{width:100%;height:100%;object-fit:cover}.tag{font-size:.7rem;color:var(--mint);font-weight:850;text-transform:uppercase;letter-spacing:1px}.product h3{font-size:1.08rem;margin:5px 0}.product p{font-size:.9rem;color:var(--muted);margin:4px 0 15px}.product-meta{font-size:.82rem;color:var(--muted);margin:-8px 0 14px}.product-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px}.price{font-weight:800;font-size:.87rem}.original-price{display:block;color:var(--muted);font-size:.78rem;font-weight:600;text-decoration:line-through}.small{padding:9px 12px;font-size:.82rem;border-radius:10px;white-space:nowrap}.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.guide{padding:20px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#17243d,#15152e)}.guide .ico{font-size:1.7rem}.guide h3{margin:8px 0 5px}.guide p{margin:0;color:var(--muted);font-size:.9rem}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.step{padding:18px;border-radius:15px;background:var(--panel);border:1px solid var(--line)}.step b{color:var(--mint);font-size:.8rem}.step h3{margin:5px 0}.step p{margin:0;color:var(--muted);font-size:.9rem}.disclosure{margin:30px 0 10px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#111a2d;color:var(--muted);font-size:.84rem}.disclosure strong{color:#fff}footer{border-top:1px solid var(--line);margin-top:25px;padding:28px 0 40px;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.empty{grid-column:1/-1;padding:35px;text-align:center;border:1px dashed var(--line);border-radius:15px;color:var(--muted)}
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:45px}.categories{grid-template-columns:repeat(4,1fr)}nav{display:none}}
-@media(max-width:600px){.grid,.guide-grid,.how{grid-template-columns:1fr}.categories{grid-template-columns:repeat(3,1fr)}.hero h1{letter-spacing:-2px}.section-head{align-items:start;flex-direction:column}.search{flex-direction:column}.search .btn{width:100%}}
+@media(max-width:600px){.wrap{width:calc(100% - 28px)}.grid,.guide-grid,.how{grid-template-columns:1fr}.categories{grid-template-columns:repeat(3,1fr)}.hero h1{letter-spacing:-2px}.section-head{align-items:start;flex-direction:column}.search{flex-direction:column}.search .btn{width:100%}.hero-art .art-icon{font-size:3.2rem;letter-spacing:5px}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#">Vyrovant</a><nav><a href="#categories">Categories</a><a href="#picks">Recommendations</a><a href="#guides">Buying guides</a><a href="#how">How it works</a></nav><a class="nav-cta" href="#picks">Explore picks</a></div></header>
 <main class="wrap">
 <section class="hero">
-<div><div class="eyebrow">Smarter shopping starts here</div><h1>Find gear worth <em>your money.</em></h1><p class="lead">Gaming, computers, phones, TVs, home tech, and everyday gadgets. Browse practical buying advice and compare what matters before you spend.</p><div class="search"><input id="search" type="search" placeholder="Search laptops, TVs, headphones…" aria-label="Search recommendations"><button class="btn" id="searchBtn">Search</button></div></div>
-<div class="hero-art"><div><div class="eyebrow">The Vyrovant approach</div><h2>Good choices.<br>Less guesswork.</h2><p>Useful comparisons and clear recommendations across the tech you use every day.</p></div><div class="art-icon">🎮 💻 📱</div><div class="muted">Gaming • Tech • Home • Everyday</div></div>
+<div><div class="eyebrow">Smarter shopping starts here</div><h1>Find gear worth <em>your money.</em></h1><p class="lead">Gaming, computers, phones, TVs, home tech, and everyday gadgets. Browse practical buying advice and compare what matters before you spend.</p><div class="search"><input id="search" type="search" placeholder="Search laptops, TVs, headphones…" aria-label="Search recommendations"><button class="btn" id="searchBtn" type="button">Search</button></div></div>
+<div class="hero-art"><div><div class="eyebrow">The Vyrovant approach</div><h2>Good choices.<br>Less guesswork.</h2><p>Useful comparisons and clear recommendations across the tech you use every day.</p></div><div class="art-icon" aria-hidden="true">🎮 💻 📱</div><div class="muted">Gaming • Tech • Home • Everyday</div></div>
 </section>
 <section id="categories"><div class="section-head"><h2>Explore categories</h2><span class="muted">A little bit of everything</span></div><div class="categories" id="categoryGrid">
-<div class="cat active" data-cat="All"><span>✨</span><b>Everything</b></div><div class="cat" data-cat="Gaming"><span>🎮</span><b>Gaming</b></div><div class="cat" data-cat="Computers"><span>💻</span><b>Computers</b></div><div class="cat" data-cat="Phones"><span>📱</span><b>Phones</b></div><div class="cat" data-cat="TV & Audio"><span>📺</span><b>TV & Audio</b></div><div class="cat" data-cat="Home Tech"><span>🏠</span><b>Home tech</b></div><div class="cat" data-cat="Everyday Tech"><span>⌚</span><b>Everyday tech</b></div>
+<button class="cat active" type="button" data-cat="All"><span>✨</span><b>Everything</b></button>
+<button class="cat" type="button" data-cat="Gaming"><span>🎮</span><b>Gaming</b></button>
+<button class="cat" type="button" data-cat="Computers"><span>💻</span><b>Computers</b></button>
+<button class="cat" type="button" data-cat="Phones"><span>📱</span><b>Phones</b></button>
+<button class="cat" type="button" data-cat="TV &amp; Audio"><span>📺</span><b>TV &amp; Audio</b></button>
+<button class="cat" type="button" data-cat="Home Tech"><span>🏠</span><b>Home tech</b></button>
+<button class="cat" type="button" data-cat="Everyday Tech"><span>⌚</span><b>Everyday tech</b></button>
 </div></section>
-<section id="picks"><div class="section-head"><h2>Recommendations</h2><span class="muted" id="count">Loading picks…</span></div><div class="filters" id="filters"><button class="active" data-filter="All">All</button><button data-filter="Gaming">Gaming</button><button data-filter="Computers">Computers</button><button data-filter="Phones">Phones</button><button data-filter="TV & Audio">TV & audio</button><button data-filter="Home Tech">Home tech</button><button data-filter="Everyday Tech">Everyday tech</button></div><div class="grid" id="productGrid"></div></section>
+<section id="picks"><div class="section-head"><h2>Recommendations</h2><span class="muted" id="count" aria-live="polite">Loading picks…</span></div><div class="filters" id="filters">
+<button class="active" type="button" data-filter="All">All</button><button type="button" data-filter="Gaming">Gaming</button><button type="button" data-filter="Computers">Computers</button><button type="button" data-filter="Phones">Phones</button><button type="button" data-filter="TV &amp; Audio">TV &amp; audio</button><button type="button" data-filter="Home Tech">Home tech</button><button type="button" data-filter="Everyday Tech">Everyday tech</button>
+</div><div class="grid" id="productGrid"><div class="empty">Loading recommendations…</div></div></section>
 <section id="guides"><div class="section-head"><h2>Shop smarter</h2><span class="muted">A few checks can save you money</span></div><div class="guide-grid">
 <article class="guide"><div class="ico">💸</div><h3>Set your real budget</h3><p>Include tax, delivery, accessories, and any subscription costs—not just the sticker price.</p></article>
 <article class="guide"><div class="ico">⚖️</div><h3>Compare the exact model</h3><p>Check model numbers and specifications so you are comparing like with like.</p></article>
 <article class="guide"><div class="ico">🔎</div><h3>Check the seller</h3><p>Review return windows, warranty coverage, shipping costs, and seller reputation.</p></article>
 </div></section>
-<section id="how"><div class="section-head"><h2>How Vyrovant works</h2></div><div class="how"><div class="step"><b>01 / DISCOVER</b><h3>Find a category</h3><p>Search or browse products and buying guides.</p></div><div class="step"><b>02 / COMPARE</b><h3>Check the details</h3><p>Review the features, total cost, and seller terms.</p></div><div class="step"><b>03 / DECIDE</b><h3>Buy with confidence</h3><p>Follow a retailer link when a suitable product and verified offer are available.</p></div></div>
-<div class="disclosure"><strong>Affiliate disclosure:</strong> Vyrovant may earn a commission from qualifying purchases made through links on this site, at no extra cost to you. We aim to recommend products based on usefulness and value. This starter version contains buying-guide placeholders, not verified live deals, prices, stock, or retailer links. We will only add affiliate links after the relevant program approves the site and the product details are checked.</div></section>
+<section id="how"><div class="section-head"><h2>How Vyrovant works</h2></div><div class="how">
+<div class="step"><b>01 / DISCOVER</b><h3>Find a category</h3><p>Search or browse products and buying guides.</p></div>
+<div class="step"><b>02 / COMPARE</b><h3>Check the details</h3><p>Review the features, total cost, and seller terms.</p></div>
+<div class="step"><b>03 / DECIDE</b><h3>Buy with confidence</h3><p>Follow a retailer link when a suitable product and verified offer are available.</p></div>
+</div><div class="disclosure"><strong>Affiliate disclosure:</strong> Vyrovant may earn a commission from qualifying purchases made through links on this site, at no extra cost to you. We aim to recommend products based on usefulness and value. This starter version contains buying-guide placeholders, not verified live deals, prices, stock, or retailer links. We will only add affiliate links after the relevant program approves the site and the product details are checked.</div></section>
 </main>
-<footer><div class="wrap foot"><div><a class="brand" href="#">Vyrovant</a><br>Find gear worth your money.</div><div>Contact: <a href="mailto:hello@dealnest.example">add-your-email@yourdomain.com</a><br>© <span id="year"></span> Vyrovant. All rights reserved.</div></div></footer>
+<footer><div class="wrap foot"><div><a class="brand" href="#">Vyrovant</a><br>Find gear worth your money.</div><div>Contact: add-your-email@yourdomain.com<br>© <span id="year"></span> Vyrovant. All rights reserved.</div></div></footer>
 <script>
-const products=[
-{id:"gaming-laptop",category:"Computers",icon:"💻",name:"Gaming laptop checklist",label:"Buying guide",price:"Compare current prices",description:"What to look for in graphics, cooling, memory, screen quality, and upgrade options.",link:"#guides"},
-{id:"gaming-headset",category:"Gaming",icon:"🎧",name:"Gaming headset guide",label:"Popular category",price:"Compare current prices",description:"Compare comfort, microphone quality, connection type, and console compatibility.",link:"#guides"},
-{id:"4k-tv",category:"TV & Audio",icon:"📺",name:"4K TV buying guide",label:"Buying guide",price:"Compare current prices",description:"Understand refresh rates, HDR, HDMI 2.1, screen size, and gaming features.",link:"#guides"},
-{id:"smartphone",category:"Phones",icon:"📱",name:"Smartphone comparison",label:"Buying guide",price:"Compare current prices",description:"Compare battery life, camera quality, software support, storage, and total cost.",link:"#guides"},
-{id:"smartwatch",category:"Everyday Tech",icon:"⌚",name:"Smartwatch essentials",label:"Buying guide",price:"Compare current prices",description:"Find the right balance of compatibility, battery life, comfort, and features.",link:"#guides"},
-{id:"home-tech",category:"Home Tech",icon:"🏠",name:"Smart home starter guide",label:"Buying guide",price:"Compare current prices",description:"Explore smart plugs, lighting, speakers, cameras, and compatibility basics.",link:"#guides"},
-{id:"gaming-monitor",category:"Gaming",icon:"🖥️",name:"Gaming monitor checklist",label:"Buying guide",price:"Compare current prices",description:"Choose resolution, refresh rate, panel type, size, and connectivity for your setup.",link:"#guides"},
-{id:"earbuds",category:"TV & Audio",icon:"🎵",name:"Wireless earbuds guide",label:"Buying guide",price:"Compare current prices",description:"Compare fit, noise cancellation, microphone quality, battery life, and device support.",link:"#guides"},
-{id:"tablet",category:"Computers",icon:"📟",name:"Tablet comparison",label:"Buying guide",price:"Compare current prices",description:"Consider screen size, performance, storage, accessories, and software updates." ,link:"#guides"}
-];
-let category="All";const grid=document.getElementById("productGrid"),search=document.getElementById("search");
-function render(){const q=search.value.trim().toLowerCase();const shown=products.filter(p=>(category==="All"||p.category===category)&&(!q||[p.name,p.category,p.description].join(" ").toLowerCase().includes(q)));grid.innerHTML=shown.length?shown.map(p=>`<article class="product"><div class="product-art">${p.icon}</div><div class="tag">${p.category} · ${p.label}</div><h3>${p.name}</h3><p>${p.description}</p><div class="product-bottom"><span class="price">${p.price}</span><a class="btn small" href="${p.link}">Read guide</a></div></article>`).join(""):'<div class="empty">No matches yet. Try another search or category.</div>';document.getElementById("count").textContent=`${shown.length} ${shown.length===1?"recommendation":"recommendations"}`;}
-function setCategory(v){category=v;document.querySelectorAll(".cat").forEach(x=>x.classList.toggle("active",x.dataset.cat===v));document.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("active",x.dataset.filter===v));render();}
-document.querySelectorAll(".cat").forEach(x=>x.addEventListener("click",()=>{setCategory(x.dataset.cat);document.getElementById("picks").scrollIntoView({behavior:"smooth"});}));
-document.querySelectorAll(".filters button").forEach(x=>x.addEventListener("click",()=>setCategory(x.dataset.filter)));
-document.getElementById("searchBtn").addEventListener("click",()=>{render();document.getElementById("picks").scrollIntoView({behavior:"smooth"});});
-search.addEventListener("input",render);document.getElementById("year").textContent=new Date().getFullYear();render();
+let products = [];
+let category = "All";
+const grid = document.getElementById("productGrid");
+const search = document.getElementById("search");
+const count = document.getElementById("count");
+
+function safeLink(value) {
+  const link = String(value || "#guides").trim();
+  if (link.startsWith("#") || link.startsWith("https://") || link.startsWith("http://")) return link;
+  return "#guides";
+}
+
+function productCard(product) {
+  const card = document.createElement("article");
+  card.className = "product";
+
+  const art = document.createElement("div");
+  art.className = "product-art";
+  if (product.image) {
+    const image = document.createElement("img");
+    image.src = product.image;
+    image.alt = product.name || "Product";
+    image.loading = "lazy";
+    art.appendChild(image);
+  } else {
+    art.textContent = product.icon || "✨";
+  }
+
+  const tag = document.createElement("div");
+  tag.className = "tag";
+  tag.textContent = [product.category, product.label].filter(Boolean).join(" · ");
+
+  const title = document.createElement("h3");
+  title.textContent = product.name || "Untitled recommendation";
+
+  const description = document.createElement("p");
+  description.textContent = product.description || "";
+
+  card.append(art, tag, title, description);
+
+  const details = [];
+  if (product.retailer) details.push("Retailer: " + product.retailer);
+  if (product.checked) details.push("Checked: " + product.checked);
+  if (details.length) {
+    const meta = document.createElement("div");
+    meta.className = "product-meta";
+    meta.textContent = details.join(" · ");
+    card.appendChild(meta);
+  }
+
+  const bottom = document.createElement("div");
+  bottom.className = "product-bottom";
+
+  const priceWrap = document.createElement("span");
+  priceWrap.className = "price";
+  priceWrap.textContent = product.price || "Compare current prices";
+  if (product.originalPrice) {
+    const original = document.createElement("span");
+    original.className = "original-price";
+    original.textContent = product.originalPrice;
+    priceWrap.appendChild(original);
+  }
+
+  const link = document.createElement("a");
+  link.className = "btn small";
+  link.href = safeLink(product.link);
+  link.textContent = product.linkText || (safeLink(product.link).startsWith("#") ? "Read guide" : "View deal");
+  if (!link.href.includes("#")) {
+    link.target = "_blank";
+    link.rel = "noopener noreferrer sponsored";
+  }
+
+  bottom.append(priceWrap, link);
+  card.appendChild(bottom);
+  return card;
+}
+
+function render() {
+  const q = search.value.trim().toLowerCase();
+  const shown = products.filter(product => {
+    const matchesCategory = category === "All" || product.category === category;
+    const searchable = [product.name, product.category, product.description, product.retailer, product.label]
+      .filter(Boolean).join(" ").toLowerCase();
+    return matchesCategory && (!q || searchable.includes(q));
+  });
+
+  grid.replaceChildren();
+  if (shown.length) {
+    shown.forEach(product => grid.appendChild(productCard(product)));
+  } else {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "No matches yet. Try another search or category.";
+    grid.appendChild(empty);
+  }
+  count.textContent = shown.length + " " + (shown.length === 1 ? "recommendation" : "recommendations");
+}
+
+function setCategory(value) {
+  category = value;
+  document.querySelectorAll(".cat").forEach(item => item.classList.toggle("active", item.dataset.cat === value));
+  document.querySelectorAll(".filters button").forEach(item => item.classList.toggle("active", item.dataset.filter === value));
+  render();
+}
+
+document.querySelectorAll(".cat").forEach(item => item.addEventListener("click", () => {
+  setCategory(item.dataset.cat);
+  document.getElementById("picks").scrollIntoView({behavior:"smooth"});
+}));
+document.querySelectorAll(".filters button").forEach(item => item.addEventListener("click", () => setCategory(item.dataset.filter)));
+document.getElementById("searchBtn").addEventListener("click", () => {
+  render();
+  document.getElementById("picks").scrollIntoView({behavior:"smooth"});
+});
+search.addEventListener("input", render);
+document.getElementById("year").textContent = new Date().getFullYear();
+
+fetch("products.json", {cache:"no-store"})
+  .then(response => {
+    if (!response.ok) throw new Error("products.json could not be loaded");
+    return response.json();
+  })
+  .then(data => {
+    products = Array.isArray(data) ? data : (Array.isArray(data.products) ? data.products : []);
+    render();
+  })
+  .catch(() => {
+    products = [];
+    grid.replaceChildren();
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "Recommendations could not be loaded right now. Please refresh the page.";
+    grid.appendChild(empty);
+    count.textContent = "Recommendations unavailable";
+  });
 </script>
-</body></html>
+</body>
+</html>
