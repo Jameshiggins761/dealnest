@@ -1,4 +1,4 @@
-# DealNest starter website
+# Vyrovant starter website
 
 ## Preview
 Open `index.html` in a modern browser. It is a responsive, static website with category filters and search.
