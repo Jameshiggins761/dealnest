@@ -146,7 +146,7 @@
     "icon": "\ud83d\udcf1",
     "name": "Samsung Galaxy A17 5G 128GB Unlocked \u2014 Blue",
     "label": "Budget",
-    "price": "$219.99",
+    "price": "$269.99",
     "description": "Model SM-A176UZBAXAA. Unlocked 128GB phone; price shown for connecting to a carrier later.",
     "retailer": "Best Buy",
     "checked": "2026-12-31; recheck 2027-01-01",
@@ -525,20 +525,6 @@
     "link": "https://www.bestbuy.com/product/apple-mac-mini-desktop-m6-chip-16gb-memory-256gb-ssd-silver/JJGCQYQLWR/sku/6566933",
     "linkText": "View product",
     "image": "https://cdn.visaovip.com/img/prod/apple-mac-mini-mhqk4lla-a3534-m6-12-core-16gb-de-ram-256gb-ssd-silver-2026/61692/749683.jpg"
-  },
-  {
-    "id": "hp-victus-15-6-inch-gaming-laptop-mica-silver",
-    "category": "Computers",
-    "icon": "\ud83d\udcbb",
-    "name": "HP Victus 15.6-inch Gaming Laptop \u2014 Mica Silver",
-    "label": "Midrange",
-    "price": "$829.99",
-    "description": "Model 15-fb3023dx / E91LDUA#ABA. 15.6-inch FHD 144Hz, AMD Ryzen 5 8645HS, NVIDIA GeForce RTX 4050, 8GB RAM, 512GB SSD, Mica Silver.",
-    "retailer": "Best Buy",
-    "checked": "2026-12-31; recheck 2027-01-01",
-    "link": "https://www.bestbuy.com/product/hp-victus-15-6-gaming-laptop-amd-ryzen-5-8645hs-2023-8gb-memory-nvidia-geforce-rtx-4050-512gb-storage-mica-silver/JXQSYRPFWS/sku/6695552",
-    "linkText": "View product",
-    "image": null
   },
   {
     "id": "apple-macbook-air-13-inch-m5-16gb-512gb-midnight",
