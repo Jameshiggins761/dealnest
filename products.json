@@ -142,7 +142,7 @@
   },
   {
     "id": "samsung-galaxy-a17-5g",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Samsung Galaxy A17 5G 128GB Unlocked \u2014 Blue",
     "label": "Budget",
@@ -156,7 +156,7 @@
   },
   {
     "id": "google-pixel-10a",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Google Pixel 10a 128GB Unlocked \u2014 Obsidian",
     "label": "Midrange",
@@ -170,7 +170,7 @@
   },
   {
     "id": "apple-iphone-17-256gb",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Apple iPhone 17 256GB Unlocked \u2014 Black",
     "label": "Premium",
@@ -184,7 +184,7 @@
   },
   {
     "id": "samsung-galaxy-s26-ultra",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Samsung Galaxy S26 Ultra 256GB Unlocked \u2014 Black",
     "label": "Premium",
@@ -198,7 +198,7 @@
   },
   {
     "id": "samsung-galaxy-z-fold8-ultra",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Samsung Galaxy Z Fold8 Ultra 256GB Unlocked \u2014 Graphite",
     "label": "Premium",
@@ -296,7 +296,7 @@
   },
   {
     "id": "fitbit-charge-6",
-    "category": "Everyday Tech",
+    "category": "Phones & Wearables",
     "icon": "\u231a",
     "name": "Google Fitbit Charge 6 \u2014 Obsidian",
     "label": "Budget",
@@ -310,7 +310,7 @@
   },
   {
     "id": "apple-airpods-pro-3",
-    "category": "Everyday Tech",
+    "category": "TV & Audio",
     "icon": "\ud83c\udfa7",
     "name": "Apple AirPods Pro 3 with MagSafe USB-C Case \u2014 White",
     "label": "Midrange",
@@ -325,7 +325,7 @@
   },
   {
     "id": "apple-watch-series-12-42mm",
-    "category": "Everyday Tech",
+    "category": "Phones & Wearables",
     "icon": "\u231a",
     "name": "Apple Watch Series 12 GPS 42mm \u2014 Light Gold, Sand Sport Band S/M",
     "label": "Midrange",
@@ -340,7 +340,7 @@
   },
   {
     "id": "philips-hue-essentials-a19-2pack",
-    "category": "Home Tech",
+    "category": "Smart Home",
     "icon": "\ud83d\udca1",
     "name": "Philips Hue Essentials Color A19 Bulbs \u2014 2-Pack",
     "label": "Budget",
@@ -355,7 +355,7 @@
   },
   {
     "id": "anker-zolo-power-bank-10000",
-    "category": "Accessories",
+    "category": "Lifestyle & Travel",
     "icon": "\ud83d\udd0b",
     "name": "Anker Zolo Power Bank 10,000mAh \u2014 Black",
     "label": "Budget",
@@ -369,7 +369,7 @@
   },
   {
     "id": "anker-prime-foldable-charger-100w",
-    "category": "Accessories",
+    "category": "Lifestyle & Travel",
     "icon": "\ud83d\udd0c",
     "name": "Anker Prime Foldable USB-C Charger 100W \u2014 Silver",
     "label": "Midrange",
@@ -383,7 +383,7 @@
   },
   {
     "id": "apple-pencil-pro",
-    "category": "Accessories",
+    "category": "Computers",
     "icon": "\u270f\ufe0f",
     "name": "Apple Pencil Pro \u2014 White",
     "label": "Midrange",
@@ -397,7 +397,7 @@
   },
   {
     "id": "sandisk-portable-ssd-1tb",
-    "category": "Accessories",
+    "category": "Computers",
     "icon": "\ud83d\udcbe",
     "name": "SanDisk 1TB Portable SSD \u2014 Black",
     "label": "Midrange",
@@ -584,7 +584,7 @@
   },
   {
     "id": "motorola-moto-g-2026-128gb-unlocked-pantone-slipstream",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Motorola moto g - 2026 128GB (Unlocked) - PANTONE Slipstream",
     "label": "Budget",
@@ -599,7 +599,7 @@
   },
   {
     "id": "samsung-galaxy-s26-fe-128gb-unlocked-graphite",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Samsung Galaxy S26 FE 128GB (Unlocked) - Graphite",
     "label": "Midrange",
@@ -613,7 +613,7 @@
   },
   {
     "id": "apple-iphone-17e-256gb-white-unlocked",
-    "category": "Phones",
+    "category": "Phones & Wearables",
     "icon": "\ud83d\udcf1",
     "name": "Apple iPhone 17e 256GB - White (Unlocked)",
     "label": "Midrange",
@@ -727,7 +727,7 @@
   },
   {
     "id": "ninja-blast-portable-personal-blender-18-oz-black",
-    "category": "Everyday Tech",
+    "category": "Home & Kitchen",
     "icon": "\u231a",
     "name": "Ninja Blast Portable Personal Blender 18 oz \u2014 Black",
     "label": "Budget",
@@ -742,7 +742,7 @@
   },
   {
     "id": "waterpik-ultra-water-flosser-white",
-    "category": "Everyday Tech",
+    "category": "Beauty & Personal Care",
     "icon": "\u231a",
     "name": "Waterpik Ultra Water Flosser \u2014 White",
     "label": "Budget",
@@ -756,7 +756,7 @@
   },
   {
     "id": "levoit-core-mini-p-air-purifier-white",
-    "category": "Everyday Tech",
+    "category": "Home & Kitchen",
     "icon": "\u231a",
     "name": "Levoit Core Mini-P Air Purifier \u2014 White",
     "label": "Budget",
@@ -770,7 +770,7 @@
   },
   {
     "id": "sunbeam-heated-microplush-throw-blanket-50x70-big-blue",
-    "category": "Everyday Tech",
+    "category": "Home & Kitchen",
     "icon": "\u231a",
     "name": "Sunbeam Heated Microplush Throw Blanket 50 x 70 in \u2014 Big Blue",
     "label": "Budget",
@@ -784,7 +784,7 @@
   },
   {
     "id": "withings-body-smart-smart-scale-white",
-    "category": "Everyday Tech",
+    "category": "Beauty & Personal Care",
     "icon": "\u231a",
     "name": "Withings Body Smart Smart Scale \u2014 White",
     "label": "Midrange",
@@ -798,7 +798,7 @@
   },
   {
     "id": "hatch-restore-3-sunrise-alarm-clock-sound-machine-putty",
-    "category": "Everyday Tech",
+    "category": "Smart Home",
     "icon": "\u231a",
     "name": "Hatch Restore 3 Sunrise Alarm Clock Sound Machine \u2014 Putty",
     "label": "Midrange",
@@ -812,7 +812,7 @@
   },
   {
     "id": "therabody-theragun-mini-plus-portable-massage-gun-with-heat-black",
-    "category": "Everyday Tech",
+    "category": "Beauty & Personal Care",
     "icon": "\u231a",
     "name": "Therabody Theragun Mini Plus Portable Massage Gun with Heat \u2014 Black",
     "label": "Premium",
@@ -826,7 +826,7 @@
   },
   {
     "id": "oura-ring-4-smart-ring-gold",
-    "category": "Everyday Tech",
+    "category": "Phones & Wearables",
     "icon": "\u231a",
     "name": "Oura Ring 4 Smart Ring \u2014 Gold",
     "label": "Premium",
@@ -841,7 +841,7 @@
   },
   {
     "id": "wyze-cam-v4-2-5k-qhd-indoor-outdoor-security-camera-white-1-pack",
-    "category": "Home Tech",
+    "category": "Smart Home",
     "icon": "\ud83c\udfe0",
     "name": "Wyze Cam v4 2.5K QHD Indoor/Outdoor Security Camera \u2014 White, 1-Pack",
     "label": "Budget",
@@ -855,7 +855,7 @@
   },
   {
     "id": "govee-rgbic-table-lamp",
-    "category": "Home Tech",
+    "category": "Smart Home",
     "icon": "\ud83c\udfe0",
     "name": "Govee RGBIC Table Lamp",
     "label": "Budget",
@@ -869,7 +869,7 @@
   },
   {
     "id": "ring-battery-doorbell-2k-speckled-grey",
-    "category": "Home Tech",
+    "category": "Smart Home",
     "icon": "\ud83c\udfe0",
     "name": "Ring Battery Doorbell 2K \u2014 Speckled Grey",
     "label": "Budget",
@@ -883,7 +883,7 @@
   },
   {
     "id": "ninja-creami-7-in-1-ice-cream-maker-cloud-silver",
-    "category": "Home Tech",
+    "category": "Home & Kitchen",
     "icon": "\ud83c\udfe0",
     "name": "Ninja CREAMi 7-in-1 Ice Cream Maker \u2014 Cloud Silver",
     "label": "Midrange",
@@ -898,7 +898,7 @@
   },
   {
     "id": "shark-neverchange-air-purifier-max-white",
-    "category": "Home Tech",
+    "category": "Home & Kitchen",
     "icon": "\ud83c\udfe0",
     "name": "Shark NeverChange Air Purifier MAX \u2014 White",
     "label": "Premium",
@@ -912,7 +912,7 @@
   },
   {
     "id": "dyson-v15-detect-cordless-vacuum-yellow-nickel",
-    "category": "Home Tech",
+    "category": "Home & Kitchen",
     "icon": "\ud83c\udfe0",
     "name": "Dyson V15 Detect Cordless Vacuum \u2014 Yellow/Nickel",
     "label": "Premium",
@@ -926,7 +926,7 @@
   },
   {
     "id": "breville-barista-express-espresso-machine-stainless-steel",
-    "category": "Home Tech",
+    "category": "Home & Kitchen",
     "icon": "\ud83c\udfe0",
     "name": "Breville Barista Express Espresso Machine \u2014 Stainless Steel",
     "label": "Premium",
@@ -940,7 +940,7 @@
   },
   {
     "id": "apple-airtag-2nd-generation-1-pack",
-    "category": "Accessories",
+    "category": "Lifestyle & Travel",
     "icon": "\ud83c\udf92",
     "name": "Apple AirTag (2nd generation) 1 pack",
     "label": "Budget",
@@ -954,7 +954,7 @@
   },
   {
     "id": "hydro-flask-32-oz-wide-mouth-with-flex-chug-cap-black",
-    "category": "Accessories",
+    "category": "Lifestyle & Travel",
     "icon": "\ud83c\udf92",
     "name": "Hydro Flask 32 oz Wide Mouth with Flex Chug Cap \u2014 Black",
     "label": "Budget",
@@ -968,7 +968,7 @@
   },
   {
     "id": "peak-design-tech-pouch-coyote",
-    "category": "Accessories",
+    "category": "Lifestyle & Travel",
     "icon": "\ud83c\udf92",
     "name": "Peak Design Tech Pouch \u2014 Coyote",
     "label": "Midrange",
@@ -982,7 +982,7 @@
   },
   {
     "id": "apple-airtag-4-pack-2nd-generation",
-    "category": "Accessories",
+    "category": "Lifestyle & Travel",
     "icon": "\ud83c\udf92",
     "name": "Apple AirTag 4 Pack (2nd generation)",
     "label": "Midrange",
@@ -996,7 +996,7 @@
   },
   {
     "id": "samsonite-nuroad-carry-on-spinner-navy-gunmetal",
-    "category": "Accessories",
+    "category": "Lifestyle & Travel",
     "icon": "\ud83c\udf92",
     "name": "Samsonite NuRoad Carry-On Spinner \u2014 Navy/Gunmetal",
     "label": "Premium",
@@ -1010,7 +1010,7 @@
   },
   {
     "id": "oral-b-io-series-5-electric-toothbrush-with-brush-head-ultimate-white",
-    "category": "Beauty & Lifestyle",
+    "category": "Beauty & Personal Care",
     "icon": "\u2728",
     "name": "Oral-B iO Series 5 Electric Toothbrush with Brush Head \u2014 Ultimate White",
     "label": "Midrange",
@@ -1024,7 +1024,7 @@
   },
   {
     "id": "philips-sonicare-4100-rechargeable-electric-toothbrush-with-brush-head",
-    "category": "Beauty & Lifestyle",
+    "category": "Beauty & Personal Care",
     "icon": "\u2728",
     "name": "Philips Sonicare 4100 Rechargeable Electric Toothbrush with Brush Head \u2014 White",
     "label": "Budget",
@@ -1038,7 +1038,7 @@
   },
   {
     "id": "shark-beauty-flexstyle-air-styling-drying-system-orchid-sunrise",
-    "category": "Beauty & Lifestyle",
+    "category": "Beauty & Personal Care",
     "icon": "\u2728",
     "name": "Shark Beauty FlexStyle Air Styling & Drying System \u2014 Orchid Sunrise",
     "label": "Premium",
@@ -1052,7 +1052,7 @@
   },
   {
     "id": "cerave-moisturizing-cream-body-and-face-moisturizer-16-oz",
-    "category": "Beauty & Lifestyle",
+    "category": "Beauty & Personal Care",
     "icon": "\u2728",
     "name": "CeraVe Moisturizing Cream Body and Face Moisturizer \u2014 16 oz",
     "label": "Budget",
@@ -1066,7 +1066,7 @@
   },
   {
     "id": "braun-series-9-pro-electric-shaver-with-6-in-1-smartcare-center",
-    "category": "Beauty & Lifestyle",
+    "category": "Beauty & Personal Care",
     "icon": "\u2728",
     "name": "Braun Series 9 PRO+ Electric Shaver with 6-in-1 SmartCare Center",
     "label": "Premium",
@@ -1080,7 +1080,7 @@
   },
   {
     "id": "stanley-40-oz-stainless-steel-h2-0-flowstate-quencher-tumbler-gumdrop-",
-    "category": "Beauty & Lifestyle",
+    "category": "Lifestyle & Travel",
     "icon": "\u2728",
     "name": "Stanley 40 oz Stainless Steel H2.0 FlowState Quencher Tumbler \u2014 Gumdrop Green",
     "label": "Budget",
