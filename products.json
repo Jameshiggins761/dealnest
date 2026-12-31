@@ -1,0 +1,92 @@
+[
+  {
+    "id": "gaming-laptop",
+    "category": "Computers",
+    "icon": "\ud83d\udcbb",
+    "name": "Gaming laptop checklist",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "What to look for in graphics, cooling, memory, screen quality, and upgrade options.",
+    "link": "#guides"
+  },
+  {
+    "id": "gaming-headset",
+    "category": "Gaming",
+    "icon": "\ud83c\udfa7",
+    "name": "Gaming headset guide",
+    "label": "Popular category",
+    "price": "Compare current prices",
+    "description": "Compare comfort, microphone quality, connection type, and console compatibility.",
+    "link": "#guides"
+  },
+  {
+    "id": "4k-tv",
+    "category": "TV & Audio",
+    "icon": "\ud83d\udcfa",
+    "name": "4K TV buying guide",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "Understand refresh rates, HDR, HDMI 2.1, screen size, and gaming features.",
+    "link": "#guides"
+  },
+  {
+    "id": "smartphone",
+    "category": "Phones",
+    "icon": "\ud83d\udcf1",
+    "name": "Smartphone comparison",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "Compare battery life, camera quality, software support, storage, and total cost.",
+    "link": "#guides"
+  },
+  {
+    "id": "smartwatch",
+    "category": "Everyday Tech",
+    "icon": "\u231a",
+    "name": "Smartwatch essentials",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "Find the right balance of compatibility, battery life, comfort, and features.",
+    "link": "#guides"
+  },
+  {
+    "id": "home-tech",
+    "category": "Home Tech",
+    "icon": "\ud83c\udfe0",
+    "name": "Smart home starter guide",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "Explore smart plugs, lighting, speakers, cameras, and compatibility basics.",
+    "link": "#guides"
+  },
+  {
+    "id": "gaming-monitor",
+    "category": "Gaming",
+    "icon": "\ud83d\udda5\ufe0f",
+    "name": "Gaming monitor checklist",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "Choose resolution, refresh rate, panel type, size, and connectivity for your setup.",
+    "link": "#guides"
+  },
+  {
+    "id": "earbuds",
+    "category": "TV & Audio",
+    "icon": "\ud83c\udfb5",
+    "name": "Wireless earbuds guide",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "Compare fit, noise cancellation, microphone quality, battery life, and device support.",
+    "link": "#guides"
+  },
+  {
+    "id": "tablet",
+    "category": "Computers",
+    "icon": "\ud83d\udcdf",
+    "name": "Tablet comparison",
+    "label": "Buying guide",
+    "price": "Compare current prices",
+    "description": "Consider screen size, performance, storage, accessories, and software updates.",
+    "link": "#guides"
+  }
+]
