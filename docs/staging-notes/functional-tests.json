@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Homepage loads 31 product cards",
+    "result": "pass",
+    "detail": "31"
+  },
+  {
+    "name": "Featured picks render 3 cards",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "No console errors",
+    "result": "pass",
+    "detail": "[]"
+  },
+  {
+    "name": "No HTTP 4xx/5xx on homepage assets",
+    "result": "pass",
+    "detail": "[]"
+  },
+  {
+    "name": "Category nav: Gaming PCs & Laptops filters to 5",
+    "result": "pass",
+    "detail": "5 picks"
+  },
+  {
+    "name": "Category nav: Everyday Tech filters to 14",
+    "result": "pass",
+    "detail": "14 picks"
+  },
+  {
+    "name": "Category nav: Home restores 31",
+    "result": "pass",
+    "detail": "31 picks"
+  },
+  {
+    "name": "Category tile: Monitors & Displays filters to 1",
+    "result": "pass",
+    "detail": "1 pick"
+  },
+  {
+    "name": "Search finds AirPods Pro 3",
+    "result": "pass",
+    "detail": "Apple AirPods Pro 3 with MagSafe USB-C Case \u2014 White"
+  },
+  {
+    "name": "Search empty state appears",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Clear search and filters restores 31",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Budget filter under $100",
+    "result": "pass",
+    "detail": "9 picks"
+  },
+  {
+    "name": "Under $50 pill shows 3 picks",
+    "result": "pass",
+    "detail": "3 picks"
+  },
+  {
+    "name": "Under $100 pill shows 9 picks",
+    "result": "pass",
+    "detail": "9 picks"
+  },
+  {
+    "name": "Premium pill shows 12 picks",
+    "result": "pass",
+    "detail": "12 picks"
+  },
+  {
+    "name": "Start Shopping targets picks section",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "All 31 product links are https retailer URLs",
+    "result": "pass",
+    "detail": "31"
+  },
+  {
+    "name": "No affiliate query tags on product links",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "No struck original prices on cards",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "No Save $ / MSRP claims on homepage",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Logitech White link is SKU 910-006636",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Logitech White marked temporarily sold out",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Logitech price remains $139.99",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Govee title includes Smart Table Lamp 2S",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Product links open in new tab with noreferrer",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "All product images load",
+    "result": "pass",
+    "detail": "[]"
+  },
+  {
+    "name": "Keyboard: first Tab focuses skip link",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Keyboard: skip link jumps to picks",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Draft banner present on privacy.html",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "privacy.html links back home",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Draft banner present on terms.html",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "terms.html links back home",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Draft banner present on contact.html",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "contact.html links back home",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Draft banner present on buying-standards.html",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "buying-standards.html links back home",
+    "result": "pass",
+    "detail": ""
+  },
+  {
+    "name": "Mobile 390: Everyday Tech reachable and filters",
+    "result": "pass",
+    "detail": "14 picks"
+  },
+  {
+    "name": "Mobile 390: no horizontal overflow",
+    "result": "pass",
+    "detail": "0"
+  },
+  {
+    "name": "Mobile 375: no horizontal overflow",
+    "result": "pass",
+    "detail": "0"
+  },
+  {
+    "name": "Local file:// preview loads 31 picks",
+    "result": "pass",
+    "detail": "31"
+  }
+]

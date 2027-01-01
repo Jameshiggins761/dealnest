@@ -1,0 +1,32 @@
+[
+ {
+  "id": "8bitdo-ultimate-2c",
+  "name": "8BitDo Ultimate 2C Wireless Controller \u2014 Transparent Black",
+  "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/7e63fd04-895a-4b1c-8860-3c2cbee16a53.png;maxHeight=750;maxWidth=750?format=webp",
+  "status": 200,
+  "content_type": "image/webp",
+  "bytes": 22642,
+  "sha256": "3e24db9ffc8ffefd979d675314cfdf1d08e168b272cfcc4665c946ba1f577f59",
+  "file": "qa-featured-evidence/8bitdo-ultimate-2c.webp"
+ },
+ {
+  "id": "steelseries-arctis-nova-7-wireless-gen-2-black",
+  "name": "SteelSeries Arctis Nova 7 Wireless Gen 2 \u2014 Black",
+  "url": "https://images.ctfassets.net/hmm5mo4qf4mf/2yt5bxGCEbi0Wym2AHqWAQ/c5603bd4ed02257fc86036e15271da62/arctis_nova_7_wl_gen_2_black_pdp_img_buy_01.png?fm=webp&q=90&fit=scale&w=800",
+  "status": 200,
+  "content_type": "image/webp",
+  "bytes": 20116,
+  "sha256": "4ab7b45f9ce565b7c6304638917826411e2fcd7f8299d02b4a135e47fbb73a8e",
+  "file": "qa-featured-evidence/steelseries-arctis-nova-7-wireless-gen-2-black.webp"
+ },
+ {
+  "id": "hyperx-omen-27-oled",
+  "name": "HyperX OMEN 27-inch OLED QHD 240Hz Gaming Monitor \u2014 Black",
+  "url": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/27182557-0bb6-4846-818c-30253915c52c.jpg;maxHeight=1920;maxWidth=900?format=webp",
+  "status": 200,
+  "content_type": "image/webp",
+  "bytes": 36598,
+  "sha256": "383bfb3408db584afdf83961979fb760c8fa38db5d81cb45ca075b8401410564",
+  "file": "qa-featured-evidence/hyperx-omen-27-oled.webp"
+ }
+]
