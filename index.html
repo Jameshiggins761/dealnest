@@ -106,7 +106,7 @@ body.hide-decorative-images .cat{background:linear-gradient(160deg,#2e1065,#0a0d
 .guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .guide{padding:20px;border:1px solid #7c3aed55;border-radius:16px;background:linear-gradient(150deg,#10142b,#0a0d1d)}
 .guide .ico{font-size:1.7rem}.guide h3{margin:8px 0 5px}.guide p{margin:0;color:var(--muted);font-size:.92rem}
-.disclosure{margin:26px 0 6px;padding:16px 18px;border:1px solid #7c3aed55;border-radius:14px;background:#0a0d1d;color:var(--muted);font-size:.86rem}
+.disclosure{margin:26px 0 6px;padding:16px 18px;border:1px solid #7c3aed55;border-radius:14px;background:#0a0d1d;color:var(--muted);font-size:.86rem}.affiliate-note{margin:0 0 8px;color:var(--muted);font-size:.78rem;font-weight:700}
 .disclosure strong{color:#fff}
 footer{border-top:1px solid #7c3aed55;margin-top:22px;padding:30px 0 42px}
 .foot{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
@@ -183,6 +183,7 @@ footer{border-top:1px solid #7c3aed55;margin-top:22px;padding:30px 0 42px}
  </div>
 </header>
 <main class="wrap" id="main">
+<p class="disclosure wrap" data-affiliate-disclosure data-affiliate-disclosure-text hidden></p>
 <section class="hero" aria-label="Introduction">
  <div>
   <h1><span class="l1">Gaming first.</span><br><span class="l2">Tech second.</span></h1>
@@ -209,6 +210,7 @@ footer{border-top:1px solid #7c3aed55;margin-top:22px;padding:30px 0 42px}
 </section>
 <section id="featured" aria-label="Featured gaming picks">
  <div class="section-head"><h2><span class="slashes">//</span> Featured Gaming Picks</h2><a class="muted" href="#picks">View All Products →</a></div>
+ <p class="disclosure" data-affiliate-disclosure data-affiliate-disclosure-text hidden></p>
  <div class="featured" id="featuredGrid" aria-busy="true"><div class="empty" role="status">Loading featured picks…</div></div>
 </section>
 <section aria-label="Why Vyrovant">
@@ -221,6 +223,7 @@ footer{border-top:1px solid #7c3aed55;margin-top:22px;padding:30px 0 42px}
 </section>
 <section id="picks" aria-label="All product picks">
  <div class="section-head"><h2><span class="slashes">//</span> Budget Gaming First</h2><span class="muted" id="count" role="status" aria-live="polite">Loading picks…</span></div>
+ <p class="disclosure" data-affiliate-disclosure data-affiliate-disclosure-text hidden></p>
  <div class="filters" id="filters" role="group" aria-label="Category filter">
   <button class="active" type="button" aria-pressed="true" data-filter="All">All</button>
   <button type="button" aria-pressed="false" data-filter="Gaming PCs &amp; Laptops">Gaming PCs &amp; Laptops</button>
@@ -245,7 +248,8 @@ footer{border-top:1px solid #7c3aed55;margin-top:22px;padding:30px 0 42px}
   <article class="guide"><div class="ico" aria-hidden="true">⚖️</div><h3>Compare the exact model</h3><p>Check model numbers and specifications so you are comparing like with like.</p></article>
   <article class="guide"><div class="ico" aria-hidden="true">🔎</div><h3>Check the seller</h3><p>Review return windows, warranty coverage, shipping costs, and seller reputation.</p></article>
  </div>
- <div class="disclosure"><strong>Link and price disclosure:</strong> Product links currently go directly to retailers and are not affiliate links, so Vyrovant does not earn a commission from them. Prices, sellers, and availability were checked on the date shown on each product and can change; availability and shipping/pickup options vary by location and ZIP code. Some listings may be sold by third-party marketplace sellers — the seller named on the retailer page is the seller of record, so check seller, specifications, and return terms before ordering. If affiliate links are added later, Vyrovant may earn a commission from qualifying purchases at no extra cost to you, and those links will be disclosed.</div>
+ <div class="disclosure" data-affiliate-when-off><strong>Link and price disclosure:</strong> Product links currently go directly to retailers and are not affiliate links, so Vyrovant does not earn a commission from them. Prices, sellers, and availability were checked on the date shown on each product and can change; availability and shipping/pickup options vary by location and ZIP code. Some listings may be sold by third-party marketplace sellers — the seller named on the retailer page is the seller of record, so check seller, specifications, and return terms before ordering. If affiliate links are added later, Vyrovant may earn a commission from qualifying purchases at no extra cost to you, and those links will be disclosed.</div>
+ <div class="disclosure" data-affiliate-when-on hidden><strong>Link and price disclosure:</strong> Some product links are affiliate links. If you buy through them, Vyrovant may earn a commission at no extra cost to you. <span data-affiliate-amazon-sentence hidden></span> Prices, sellers, and availability were checked on the date shown on each product and can change; availability and shipping/pickup options vary by location and ZIP code. Some listings may be sold by third-party marketplace sellers — the seller named on the retailer page is the seller of record, so check seller, specifications, and return terms before ordering.</div>
 </section>
 </main>
 <footer>
@@ -258,6 +262,8 @@ footer{border-top:1px solid #7c3aed55;margin-top:22px;padding:30px 0 42px}
   <div class="copy">© <span id="year"></span> Vyrovant. All rights reserved. Gaming first. Tech second.</div>
  </div>
 </footer>
+<script src="affiliate-config.js"></script>
+<script src="affiliate.js"></script>
 <script src="products.js"></script>
 <script>
 const categoryOrder = ["Gaming PCs & Laptops","Monitors & Displays","Keyboards, Mice & Headsets","Controllers & Console Gaming","Desks, Chairs, Lighting & Setup","Everyday Tech"];
@@ -294,12 +300,14 @@ function productCard(product,pick){
   if(bits.length){const meta=document.createElement("div");meta.className="product-meta";meta.textContent=bits.join("  ·  ");card.appendChild(meta);}
   if(product.stockStatus==="temporarily-sold-out"){const s=document.createElement("div");s.className="stock-flag";s.setAttribute("role","status");s.textContent=product.stockLabel||"Temporarily sold out";card.appendChild(s);}
   if(product.availability){const a=document.createElement("div");a.className="product-meta";a.textContent=product.availability;card.appendChild(a);}
+  const resolved=window.VyrovantAffiliate?window.VyrovantAffiliate.resolveProductLink(product):{href:product.link,affiliate:false};
+  if(resolved.affiliate){const note=document.createElement("div");note.className="affiliate-note";note.textContent="Affiliate link";card.appendChild(note);}
   const bottom=document.createElement("div");bottom.className="product-bottom";
   const priceWrap=document.createElement("span");priceWrap.className="price";priceWrap.textContent=product.price||"Compare current prices";
-  const link=document.createElement("a");link.className="btn small";link.href=safeLink(product.link);
-  link.textContent=product.linkText||(safeLink(product.link).startsWith("#")?"Read guide":"View deal →");
+  const link=document.createElement("a");link.className="btn small";link.href=safeLink(resolved.href);
+  link.textContent=product.linkText||(safeLink(resolved.href).startsWith("#")?"Read guide":"View deal →");
   link.setAttribute("aria-label",link.textContent.replace(" →","")+": "+(product.name||"product")+(product.retailer?" at "+product.retailer:"")+" (opens in a new tab)");
-  if(!link.href.includes("#")){link.target="_blank";link.rel="noopener noreferrer";}
+  if(!link.href.includes("#")){link.target="_blank";link.rel=resolved.affiliate?"sponsored noopener":"noopener noreferrer";}
   bottom.append(priceWrap,link);card.appendChild(bottom);return card;
 }
 function renderFeatured(){
@@ -352,7 +360,7 @@ function loadProducts(){
   grid.setAttribute("aria-busy","true");count.textContent="Loading picks…";
   const controller=("AbortController" in window)?new AbortController():null;
   const timer=controller?setTimeout(()=>controller.abort(),10000):null;
-  const apply=data=>{products=Array.isArray(data)?data:(Array.isArray(data.products)?data.products:[]);renderFeatured();render();};
+  const apply=data=>{products=Array.isArray(data)?data:(Array.isArray(data.products)?data.products:[]);if(window.VyrovantAffiliate)window.VyrovantAffiliate.applyAffiliateDisclosures(products);renderFeatured();render();};
   const fallback=()=>{if(Array.isArray(window.VYROVANT_PRODUCTS)&&window.VYROVANT_PRODUCTS.length){apply(window.VYROVANT_PRODUCTS);return true;}return false;};
   if(location.protocol==="file:" && fallback()){if(timer)clearTimeout(timer);return;}
   fetch("products.json",{cache:"no-store",signal:controller?controller.signal:undefined})
