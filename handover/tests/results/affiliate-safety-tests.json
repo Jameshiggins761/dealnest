@@ -1,0 +1,135 @@
+{
+  "pass": 25,
+  "fail": 0,
+  "total": 25,
+  "checks": [
+    {
+      "name": "Public tree file count is 53",
+      "ok": true,
+      "detail": "53"
+    },
+    {
+      "name": "All programs disabled with null credentials",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Default 31 links unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Default cards still show stored prices",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Default cards have no affiliate disclosure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Default page still shows Verified Prices",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject javascript affiliate URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject http affiliate URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject lookalike amazon.com.evil.example",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject userinfo host trick",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject subdomain trick amazon.com.attacker.test",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject notamazon.com",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject Newegg lookalike domain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Reject Best Buy http URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Allow documented Rakuten host click.linksynergy.com",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Allow documented Impact host sjv.io",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Allow https www.amazon.com",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Amazon affiliate card hides static price",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Amazon affiliate card does not show the stored dollar price",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Affiliate disclosure is adjacent and visible on the card",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Affiliate disclosure is not hover-only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Affiliate disclosure uses readable light text",
+      "ok": true,
+      "detail": {
+        "color": "rgb(238, 242, 255)",
+        "size": "13.76px"
+      }
+    },
+    {
+      "name": "Verified Prices claim is suppressed when an Amazon affiliate card is shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Non-Amazon card keeps its stored price",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Malicious Newegg deep link falls back to the original retailer URL",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "pass": 23,
+  "fail": 0,
+  "total": 23,
+  "checks": [
+    {
+      "name": "Shipped pages and config contain no live affiliate tag parameter",
+      "result": "pass",
+      "detail": []
+    },
+    {
+      "name": "Shipped files contain no test-only tag",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Default Amazon tag is null",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "All programs disabled by default",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "No product currently records an Amazon ASIN",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "All 31 default product links are byte-for-byte unchanged",
+      "result": "pass",
+      "detail": []
+    },
+    {
+      "name": "Default links keep rel noopener noreferrer",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Default cards show no affiliate-link note",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Default homepage hides affiliate disclosures",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Default homepage makes no third-party requests",
+      "result": "pass",
+      "detail": []
+    },
+    {
+      "name": "Default homepage does not claim Amazon association",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Default privacy.html hides enabled-state affiliate wording",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Default privacy.html still says no affiliate links are used today",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Default buying-standards.html hides enabled-state affiliate wording",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Default buying-standards.html still says no affiliate links are used today",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Default terms.html hides enabled-state affiliate wording",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Default terms.html still says no affiliate links are used today",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Enabled fixture builds amazon.com/dp/ASIN?tag= for a recorded ASIN",
+      "result": "pass",
+      "detail": "https://www.amazon.com/dp/B0TESTASIN?tag=vyrovant-test-tag"
+    },
+    {
+      "name": "Enabled fixture affiliate link uses rel sponsored noopener",
+      "result": "pass",
+      "detail": "sponsored noopener"
+    },
+    {
+      "name": "Enabled fixture shows affiliate disclosure",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Enabled fixture shows Amazon required sentence",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Enabled fixture leaves products without an ASIN on the original URL",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Enabled fixture leaves non-affiliate rel unchanged",
+      "result": "pass",
+      "detail": ""
+    }
+  ]
+}

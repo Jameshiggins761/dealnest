@@ -1,0 +1,374 @@
+{
+  "checks_71": [
+    {
+      "name": "Public tree has no internal files",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "Public tree file count is 50",
+      "result": "fail",
+      "detail": "53"
+    },
+    {
+      "name": "Draft banners removed from four info pages",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Privacy page discloses TikTok",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Affiliate disclosure present on privacy and buying standards",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "No JAMES TO CONFIRM placeholders remain",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "Placeholder switches are both false",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Homepage loads 31 product cards",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Featured picks render 3 cards",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "No console errors",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "No HTTP 4xx/5xx on homepage assets",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "Hero claim is Verified Prices, not Honest Reviews",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Stream Deck is in Desks, Chairs, Lighting & Setup",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "No docs served from site root",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Placeholder mode shows no product photos",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Placeholder mode hides hero and tile photos",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "No third-party requests on homepage load",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "OG tags present",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "twitter:card is summary_large_image",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "og:image points at rights-clear og-image.png",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Category nav: Gaming PCs & Laptops filters to 5",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Category nav: Desks/Setup includes Stream Deck",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Category nav: Everyday Tech filters to 14",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Category nav: Home restores 31",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Category tile: Monitors & Displays filters to 1",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Search finds AirPods Pro 3",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Search empty state appears",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Clear search and filters restores 31",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Budget filter under $100",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Under $50 pill shows 3 picks",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Under $100 pill shows 9 picks",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Premium pill shows 12 picks",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Start Shopping targets picks section",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "All 31 product links are https retailer URLs",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "No affiliate query tags on product links",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "No struck original prices on cards",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "No Save $ / MSRP claims on homepage",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Logitech White link is SKU 910-006636",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Logitech White marked temporarily sold out",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Logitech price remains $139.99",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Govee title includes Smart Table Lamp 2S",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Product links open in new tab with noreferrer",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Placeholder cards keep icon and product name",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Keyboard: first Tab focuses skip link",
+      "result": "pass",
+      "detail": "skip-link"
+    },
+    {
+      "name": "Keyboard: skip link jumps to picks",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Draft banner absent on privacy.html",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "privacy.html links back home",
+      "result": "pass",
+      "detail": "[\"index.html\", \"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\", \"contact.html\", \"terms.html\", \"contact.html\", \"buying-standards.html\"]"
+    },
+    {
+      "name": "privacy.html has canonical and og:image",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Draft banner absent on terms.html",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "terms.html links back home",
+      "result": "pass",
+      "detail": "[\"index.html\", \"privacy.html\", \"contact.html\", \"buying-standards.html\"]"
+    },
+    {
+      "name": "terms.html has canonical and og:image",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Draft banner absent on contact.html",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "contact.html links back home",
+      "result": "pass",
+      "detail": "[\"index.html\", \"https://www.tiktok.com/@vyrovantofficial\", \"privacy.html\", \"privacy.html\", \"terms.html\", \"buying-standards.html\"]"
+    },
+    {
+      "name": "contact.html has canonical and og:image",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Draft banner absent on buying-standards.html",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "buying-standards.html links back home",
+      "result": "pass",
+      "detail": "[\"index.html\", \"privacy.html\", \"terms.html\", \"contact.html\"]"
+    },
+    {
+      "name": "buying-standards.html has canonical and og:image",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Mobile 390: Everyday Tech reachable and filters",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Mobile 390: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Mobile 375: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Local file:// preview loads 31 picks",
+      "result": "pass",
+      "detail": ""
+    },
+    {
+      "name": "Viewport 1440px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Viewport 1400px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Viewport 1366px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Viewport 1280px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Viewport 1024px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Viewport 768px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Viewport 390px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Viewport 375px: no horizontal overflow",
+      "result": "pass",
+      "detail": "0"
+    },
+    {
+      "name": "Placeholder mode never requests product image files",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "Placeholder load makes no third-party requests",
+      "result": "pass",
+      "detail": "[]"
+    },
+    {
+      "name": "Legal pages make no third-party requests on load",
+      "result": "pass",
+      "detail": "[]"
+    }
+  ],
+  "pass": 71,
+  "fail": 1,
+  "total": 72,
+  "extra": {
+    "confirm_grep": [],
+    "staging_draft_grep": [],
+    "confirm_zero": true,
+    "no_staging_draft": true
+  },
+  "note": "Banner and JAMES TO CONFIRM checks assert the Round 7 approved state: banners removed and zero JAMES TO CONFIRM placeholders."
+}

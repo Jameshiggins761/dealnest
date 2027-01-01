@@ -1,0 +1,27 @@
+{
+  "live_url": "https://vyrovant.com/",
+  "main": "27802c830fb6ad161c59d4034bee3970902e06d7",
+  "removed_urls_404": 38,
+  "js_on": {
+    "javascript": true,
+    "requests": [
+      "https://vyrovant.com/",
+      "https://vyrovant.com/products.js",
+      "https://vyrovant.com/products.json"
+    ],
+    "unlicensed_requests": [],
+    "img_count": 0,
+    "preload_links": 0,
+    "product_cards": 31
+  },
+  "js_off": {
+    "javascript": false,
+    "requests": [
+      "https://vyrovant.com/"
+    ],
+    "unlicensed_requests": [],
+    "img_count": 0,
+    "preload_links": 0,
+    "product_cards": null
+  }
+}

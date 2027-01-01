@@ -1,0 +1,45 @@
+{
+  "commit": "7752fb43df05d328c8d6b29958c0925c34da66e3",
+  "js_on": {
+    "javascript": true,
+    "requests": [
+      "http://127.0.0.1:8765/",
+      "http://127.0.0.1:8765/products.js",
+      "http://127.0.0.1:8765/products.json"
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8765/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8765/products.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8765/products.json",
+        "status": 200
+      }
+    ],
+    "unlicensed_requests": [],
+    "unlicensed_imgs_in_dom": 0,
+    "preload_links": 0,
+    "product_cards": 31
+  },
+  "js_off": {
+    "javascript": false,
+    "requests": [
+      "http://127.0.0.1:8765/"
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8765/",
+        "status": 200
+      }
+    ],
+    "unlicensed_requests": [],
+    "unlicensed_imgs_in_dom": 0,
+    "preload_links": 0,
+    "product_cards": null
+  }
+}
