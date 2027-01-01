@@ -12,9 +12,14 @@
 <meta property="og:title" content="Vyrovant | Gaming first. Tech second.">
 <meta property="og:description" content="Vyrovant is gaming first and tech second: real gaming gear for real budgets, checked prices, honest picks, no filler.">
 <meta property="og:url" content="https://vyrovant.com/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://vyrovant.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vyrovant logo on a dark background">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vyrovant | Gaming first. Tech second.">
 <meta name="twitter:description" content="Vyrovant is gaming first and tech second: real gaming gear for real budgets, checked prices, honest picks, no filler.">
+<meta name="twitter:image" content="https://vyrovant.com/og-image.png">
 <title>Vyrovant | Gaming first. Tech second.</title>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 4l12 24L28 4h-7l-5 11L11 4z' fill='%23a855f7'/%3E%3C/svg%3E">
@@ -86,6 +91,12 @@ h2 .slashes{color:var(--purple);font-style:normal}
 .product-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:8px}
 .price{font-weight:900;font-size:1.45rem;color:var(--cyan);text-shadow:0 0 12px #0891b2aa}
 .stock-flag{display:inline-block;margin:0 0 8px;padding:4px 8px;border-radius:7px;border:1px solid #f59e0b88;background:#451a03;color:#fbbf24;font-size:.78rem;font-weight:800}
+.product-art.placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px;text-align:center}
+.product-art .ph-icon{font-size:2.6rem;line-height:1}
+.product-art .ph-name{color:var(--muted);font-size:.82rem;font-weight:700;line-height:1.3;max-width:90%}
+body.hide-decorative-images .hero-img{background:linear-gradient(135deg,#2e1065,#1e1b4b 45%,#082f49);min-height:220px}
+body.hide-decorative-images .hero-img img,body.hide-decorative-images .cat-photo{display:none}
+body.hide-decorative-images .cat{background:linear-gradient(160deg,#2e1065,#0a0d1d 70%)}
 .noscript-note{margin:18px 0;padding:14px 16px;border:1px dashed #7c3aed88;border-radius:12px;color:var(--muted)}
 .small{padding:10px 16px;font-size:.88rem;white-space:nowrap}
 .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -266,8 +277,12 @@ function formatChecked(v){const m=String(v||"").match(/(\d{4})-(\d{2})-(\d{2})/)
 function productCard(product,pick){
   const card=document.createElement("article");card.className="product";
   if(pick){const b=document.createElement("span");b.className="pick-badge "+pick.cls;b.textContent=pick.badge;card.appendChild(b);}
-  const art=document.createElement("div");art.className="product-art";art.textContent=product.icon||"✨";
-  if(product.image){const img=document.createElement("img");img.alt=product.name||"Product";img.loading=pick?"eager":"lazy";img.decoding="async";img.width=600;img.height=600;img.addEventListener("error",()=>{if(product.imageRemote&&img.dataset.fallback!=="1"){img.dataset.fallback="1";img.src=product.imageRemote;return;}img.remove();});img.src=product.image;art.appendChild(img);}
+  const art=document.createElement("div");art.className="product-art";
+  const showPlaceholder=()=>{art.classList.add("placeholder");art.replaceChildren();const icon=document.createElement("span");icon.className="ph-icon";icon.setAttribute("aria-hidden","true");icon.textContent=product.icon||"✨";const label=document.createElement("span");label.className="ph-name";label.textContent=product.name||product.category||"Product";art.append(icon,label);};
+  const localImage=typeof product.image==="string"&&product.image.startsWith("images/products/")&&!/^https?:/i.test(product.image);
+  const mayShowImage=localImage&&(product.imageLicensed===true||window.SHOW_UNLICENSED_IMAGES===true);
+  if(mayShowImage){art.textContent=product.icon||"✨";const img=document.createElement("img");img.alt=product.name||"Product";img.loading=pick?"eager":"lazy";img.decoding="async";img.width=600;img.height=600;img.addEventListener("error",()=>{img.remove();showPlaceholder();});img.src=product.image;art.appendChild(img);}
+  else{showPlaceholder();}
   const tag=document.createElement("div");tag.className="tag";tag.textContent=[product.category,product.label].filter(Boolean).join(" · ");
   const title=document.createElement("h3");title.textContent=product.name||"Untitled recommendation";
   const desc=document.createElement("p");desc.textContent=product.description||"";
@@ -355,6 +370,13 @@ function loadProducts(){
     })
     .finally(()=>{if(timer)clearTimeout(timer);});
 }
+function applyDecorativeImageGate(){
+  if(window.SHOW_UNLICENSED_DECORATIVE_IMAGES===false){
+    document.body.classList.add("hide-decorative-images");
+    document.querySelectorAll(".hero-img img, .cat-photo").forEach(img=>{img.removeAttribute("src");img.removeAttribute("srcset");});
+  }
+}
+applyDecorativeImageGate();
 loadProducts();
 </script>
 </body>
